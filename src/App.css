@@ -1,0 +1,115 @@
+/* Cores do site */
+:root {
+  --verde: #2d6a4f;
+  --verde-escuro: #1b4332;
+  --laranja: #f4a261;
+  --fundo: #f8f9fa;
+}
+
+body {
+  background-color: var(--fundo);
+}
+
+/* ---------- Navbar e footer ---------- */
+.navbar-prumo {
+  background-color: var(--verde);
+}
+
+.footer-prumo {
+  background-color: var(--verde-escuro);
+}
+
+.footer-prumo a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.footer-prumo a:hover {
+  color: white;
+}
+
+/* ---------- Botões ---------- */
+.btn-verde {
+  background-color: var(--verde);
+  color: white;
+}
+
+.btn-verde:hover {
+  background-color: var(--verde-escuro);
+  color: white;
+}
+
+.btn-laranja {
+  background-color: var(--laranja);
+  color: #222 !important;
+  border-radius: 6px;
+}
+
+.btn-laranja:hover {
+  background-color: #e76f51;
+}
+
+.text-verde {
+  color: var(--verde);
+}
+
+/* ---------- Home ---------- */
+.banner {
+  background-color: var(--verde);
+  color: white;
+  padding: 70px 0;
+}
+
+.card-categoria {
+  text-decoration: none;
+  color: #333;
+  transition: 0.2s;
+}
+
+.card-categoria:hover {
+  background-color: #e9f5ef;
+  transform: translateY(-3px);
+}
+
+.card-categoria i {
+  font-size: 2rem;
+  color: var(--verde);
+}
+
+/* ---------- Cards de profissional ---------- */
+.card-profissional {
+  transition: 0.2s;
+}
+
+.card-profissional:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--verde);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.avatar-grande {
+  width: 90px;
+  height: 90px;
+  font-size: 2.5rem;
+}
+
+.estrelas {
+  color: #f4b400;
+}
+
+/* ---------- Agendar ---------- */
+.horario-btn {
+  min-width: 80px;
+}
